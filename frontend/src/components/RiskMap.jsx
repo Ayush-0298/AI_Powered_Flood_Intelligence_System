@@ -1,3 +1,4 @@
+
 import {
   MapContainer,
   TileLayer,
@@ -7,7 +8,7 @@ import {
 } from "react-leaflet";
 
 import "leaflet/dist/leaflet.css";
-
+import "./leafletConfig";
 function RiskMap({ risk, reports, shelters }) {
   const center = [risk.latitude, risk.longitude];
 
