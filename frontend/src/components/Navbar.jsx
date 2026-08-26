@@ -5,6 +5,8 @@ import {
   Camera,
   MessageCircle,
   ShieldAlert,
+    Building2,
+    
 } from "lucide-react";
 
 function Navbar() {
@@ -33,6 +35,11 @@ function Navbar() {
       name: "SOS",
       path: "/sos",
       icon: ShieldAlert,
+    },
+    {
+      name: "Shelters",
+      path: "/shelters",
+      icon: Building2,
     },
   ];
 
