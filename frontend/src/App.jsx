@@ -1,7 +1,7 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 import Navbar from "./components/Navbar";
-
+import AIAssistant from "./pages/AIAssistant";
 import Dashboard from "./pages/Dashboard";
 import FloodMap from "./pages/FloodMap";
 import ReportFlood from "./pages/ReportFlood";
@@ -17,6 +17,7 @@ function App() {
 
       <main>
         <Routes>
+          <Route path="/assistant" element={<AIAssistant />} />
           <Route path="/" element={<Dashboard />} />
           <Route path="/map" element={<FloodMap />} />
           <Route path="/report" element={<ReportFlood />} />
